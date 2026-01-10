@@ -34,8 +34,7 @@ starscape-scripts/
 ├── startrail/
 │   ├── README.md
 │   ├── LICENSE
-│   ├── startrail.py
-│   └── startrail.sh
+│   └── startrail.py
 └── meteor-detect/
     ├── README.md
     ├── LICENSE
